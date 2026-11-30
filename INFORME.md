@@ -3,7 +3,8 @@
 # Trabajo Final Programación II: La Nona Mercedes - Compras
 
 Repositorio:
-pendiente de publicación en GitHub.
+
+https://github.com/lauracima-source/nona-mercedes-compras
 
 Alumna:
 Cima Maria Laura.
